@@ -107,6 +107,47 @@ export const PROOF_POINTS = [
   { value: "<1s", label: "load time on the sites we build" },
 ] as const;
 
+/** The two ways a client can end up after the Recommend stage. */
+export const SOLUTION_PATHS = [
+  {
+    title: "Existing software",
+    detail: "A proven system, set up and configured around how your business already works.",
+  },
+  {
+    title: "Customized solution",
+    detail: "Additional development where your requirements go beyond what existing software covers.",
+  },
+] as const;
+
+/** Implementation methodology, shown as a five-stage timeline on the homepage. */
+export const IMPLEMENTATION_STAGES = [
+  {
+    title: "Discover",
+    detail: "We understand your business processes, challenges, requirements and operational goals.",
+    deliverable: "Business requirements and process assessment",
+  },
+  {
+    title: "Recommend",
+    detail: "We identify the most suitable existing software or customized solution, define workflows and set an implementation roadmap.",
+    deliverable: "Solution design and implementation plan",
+  },
+  {
+    title: "Configure & Customize",
+    detail: "We set up the software, configure workflows, and develop and integrate additional requirements where needed.",
+    deliverable: "Configured and integrated solution",
+  },
+  {
+    title: "Test & Deploy",
+    detail: "We validate functionality, run user acceptance testing, prepare your team, migrate relevant data and launch.",
+    deliverable: "Tested system and trained users",
+  },
+  {
+    title: "Support & Optimize",
+    detail: "We monitor the transition, provide ongoing assistance and continuously improve system performance.",
+    deliverable: "Live system and post-implementation support",
+  },
+] as const;
+
 export const INDUSTRIES = [
   "Restaurants & food groups",
   "Retail & convenience",
