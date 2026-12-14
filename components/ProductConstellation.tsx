@@ -6,9 +6,10 @@ import { LogoMark } from "@/components/Logo";
 /**
  * Hero visual: the six core products as one integrated system.
  *
- * The GaMatech mark sits at the centre as the shared data every product reads
- * and writes. Each product connects to it by a spoke, along which a slow dash
- * flows to show data moving, and to its neighbours by a ring, so the picture
+ * The GaMatech mark sits at the centre as the integration layer: each product
+ * keeps its own database and exchanges data with the others through it.
+ * Each product connects to it by a spoke, along which a slow dash flows to
+ * show data moving, and to its neighbours by a ring, so the picture
  * says "these work together" rather than "here are six separate apps".
  *
  * Layout: nodes and lines share one coordinate system in percentages of the
@@ -78,8 +79,8 @@ export default function ProductConstellation() {
 
         {/* The integration diagram */}
         <p className="sr-only">
-          M5 to M10 all connect to one shared data layer and to each other, so any combination of
-          them works as one system.
+          M5 to M10 each keep their own database and connect through one integration layer and
+          to each other, so any combination of them works as one system.
         </p>
         <div className="relative mt-3 aspect-[4/5] sm:aspect-[6/5]">
           <svg
@@ -106,7 +107,7 @@ export default function ProductConstellation() {
               strokeDasharray="2 6.33"
               vectorEffect="non-scaling-stroke"
             />
-            {/* Spokes to the shared data, each with a flowing dash on top. */}
+            {/* Spokes to the integration layer, each with a flowing dash on top. */}
             {POSITIONS.map((p, i) => (
               <g key={i}>
                 <line
@@ -136,7 +137,7 @@ export default function ProductConstellation() {
             ))}
           </svg>
 
-          {/* Hub: the shared data */}
+          {/* Hub: the integration layer */}
           <div
             aria-hidden="true"
             data-node="hub"
@@ -145,7 +146,7 @@ export default function ProductConstellation() {
           >
             <LogoMark className="h-[36%] w-auto" />
             <span className="mt-1 text-[0.55rem] font-bold leading-none text-brand-800 sm:text-[0.65rem]">
-              Shared data
+              Integration
             </span>
           </div>
 
@@ -189,7 +190,7 @@ export default function ProductConstellation() {
                 <line x1="1" y1="4" x2="23" y2="4" className="stroke-brand-200" strokeWidth="2" />
                 <line x1="1" y1="4" x2="23" y2="4" className="stroke-accent-500" strokeWidth="2" strokeDasharray="4 4" />
               </svg>
-              Shared data
+              Connected through integration
             </li>
             <li className="flex items-center gap-1.5">
               <svg className="h-2 w-6 shrink-0" viewBox="0 0 24 8" fill="none">
