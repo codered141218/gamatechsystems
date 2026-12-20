@@ -6,8 +6,9 @@ import { LogoMark } from "@/components/Logo";
 /**
  * Hero visual: the six core products as one integrated system.
  *
- * The GaMatech mark sits at the centre as the integration layer: each product
- * keeps its own database and exchanges data with the others through it.
+ * GaMa Link sits at the centre: the MCP server that will connect M5 to M10
+ * (not built yet, so the hub, badge and note all say "Soon"). Each product
+ * keeps its own database.
  * Each product connects to it by a spoke, along which a slow dash flows to
  * show data moving, and to its neighbours by a ring, so the picture
  * says "these work together" rather than "here are six separate apps".
@@ -73,15 +74,16 @@ export default function ProductConstellation() {
               <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" />
               <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
             </svg>
-            Integrated
+            GaMa Link
+            <span className="hidden font-medium text-accent-600 sm:inline">· Soon</span>
           </span>
         </div>
 
         {/* The integration diagram */}
         <p className="sr-only">
-          M5 to M10 each keep their own database and connect through one integration layer and
-          to each other, so any combination of them works as one system. Coming soon: GaMa Link,
-          one MCP server that connects M5 to M10 for your AI assistant.
+          M5 to M10 each keep their own database and connect to each other. Coming soon: GaMa
+          Link, one MCP server at the centre that connects M5 to M10, so your AI assistant can
+          work across all of them from one place.
         </p>
         <div className="relative mt-3 aspect-[4/5] sm:aspect-[6/5]">
           <svg
@@ -138,7 +140,7 @@ export default function ProductConstellation() {
             ))}
           </svg>
 
-          {/* Hub: the integration layer */}
+          {/* Hub: GaMa Link, the MCP server that connects every system (coming soon) */}
           <div
             aria-hidden="true"
             data-node="hub"
@@ -146,8 +148,11 @@ export default function ProductConstellation() {
             style={{ left: `${HUB.x}%`, top: `${HUB.y}%` }}
           >
             <LogoMark className="h-[36%] w-auto" />
-            <span className="mt-1 text-[0.55rem] font-bold leading-none text-brand-800 sm:text-[0.65rem]">
-              Integration
+            <span className="mt-1 whitespace-nowrap text-[0.55rem] font-bold leading-none text-brand-800 sm:text-[0.65rem]">
+              GaMa Link
+            </span>
+            <span className="mt-0.5 rounded-full bg-accent-50 px-1.5 py-px text-[0.45rem] font-semibold uppercase leading-tight tracking-wide text-accent-700 sm:text-[0.5rem]">
+              Soon
             </span>
           </div>
 
@@ -191,7 +196,7 @@ export default function ProductConstellation() {
                 <line x1="1" y1="4" x2="23" y2="4" className="stroke-brand-200" strokeWidth="2" />
                 <line x1="1" y1="4" x2="23" y2="4" className="stroke-accent-500" strokeWidth="2" strokeDasharray="4 4" />
               </svg>
-              Connected through integration
+              Connected through GaMa Link
             </li>
             <li className="flex items-center gap-1.5">
               <svg className="h-2 w-6 shrink-0" viewBox="0 0 24 8" fill="none">
@@ -202,46 +207,10 @@ export default function ProductConstellation() {
             </li>
           </ul>
           <p className="mt-2 text-xs leading-snug text-ink-600 sm:text-[0.8rem]">
-            <span className="font-semibold text-ink-900">Start with one, add any other.</span> Each
-            system you add connects to the ones you already run.
+            <span className="font-semibold text-ink-900">GaMa Link, coming soon:</span> one MCP
+            server that connects M5 to M10, so your AI assistant can work across all your GaMatech
+            systems from one place.
           </p>
-        </div>
-
-        {/* GaMa Link: the MCP server for all six systems. Not built yet, so it
-            is marked "Coming soon" and the copy only says what it will do. */}
-        <div
-          data-callout="gama-link"
-          className="mt-3 flex items-start gap-3 rounded-2xl border border-accent-200 bg-gradient-to-br from-accent-50 to-white p-3"
-        >
-          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-900 text-white">
-            <svg
-              aria-hidden="true"
-              className="h-4 w-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <circle cx="12" cy="12" r="2.5" />
-              <circle cx="5" cy="5" r="1.8" />
-              <circle cx="19" cy="5" r="1.8" />
-              <circle cx="5" cy="19" r="1.8" />
-              <circle cx="19" cy="19" r="1.8" />
-              <path d="M6.4 6.4l3.8 3.8M17.6 6.4l-3.8 3.8M6.4 17.6l3.8-3.8M17.6 17.6l-3.8-3.8" />
-            </svg>
-          </span>
-          <div className="min-w-0 leading-snug">
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <span className="text-sm font-bold text-ink-900">GaMa Link</span>
-              <span className="badge bg-accent-100 text-[0.65rem] text-accent-800">Coming soon</span>
-            </p>
-            <p className="mt-1 text-xs text-ink-600 sm:text-[0.8rem]">
-              One MCP server that connects M5 to M10, so your AI assistant can work across all
-              your GaMatech systems from one place.
-            </p>
-          </div>
         </div>
       </div>
     </div>
