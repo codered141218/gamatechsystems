@@ -6,9 +6,8 @@ import { LogoMark } from "@/components/Logo";
 /**
  * Hero visual: the six core products as one integrated system.
  *
- * GaMa Link sits at the centre: the MCP server that will connect M5 to M10
- * (not built yet, so the hub, badge and note all say "Soon"). Each product
- * keeps its own database.
+ * GaMa Link sits at the centre: the MCP server that connects M5 to M10.
+ * Each product keeps its own database.
  * Each product connects to it by a spoke, along which a slow dash flows to
  * show data moving, and to its neighbours by a ring, so the picture
  * says "these work together" rather than "here are six separate apps".
@@ -75,13 +74,12 @@ export default function ProductConstellation() {
               <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
             </svg>
             GaMa Link
-            <span className="hidden font-medium text-accent-600 sm:inline">· Soon</span>
           </span>
         </div>
 
         {/* The integration diagram */}
         <p className="sr-only">
-          M5 to M10 each keep their own database and connect to each other. Coming soon: GaMa
+          M5 to M10 each keep their own database and connect to each other through GaMa
           Link, one MCP server at the centre that connects M5 to M10, so your AI assistant can
           work across all of them from one place.
         </p>
@@ -140,7 +138,7 @@ export default function ProductConstellation() {
             ))}
           </svg>
 
-          {/* Hub: GaMa Link, the MCP server that connects every system (coming soon) */}
+          {/* Hub: GaMa Link, the MCP server that connects every system  */}
           <div
             aria-hidden="true"
             data-node="hub"
@@ -150,9 +148,6 @@ export default function ProductConstellation() {
             <LogoMark className="h-[36%] w-auto" />
             <span className="mt-1 whitespace-nowrap text-[0.55rem] font-bold leading-none text-brand-800 sm:text-[0.65rem]">
               GaMa Link
-            </span>
-            <span className="mt-0.5 rounded-full bg-accent-50 px-1.5 py-px text-[0.45rem] font-semibold uppercase leading-tight tracking-wide text-accent-700 sm:text-[0.5rem]">
-              Soon
             </span>
           </div>
 
@@ -207,7 +202,7 @@ export default function ProductConstellation() {
             </li>
           </ul>
           <p className="mt-2 text-xs leading-snug text-ink-600 sm:text-[0.8rem]">
-            <span className="font-semibold text-ink-900">GaMa Link, coming soon:</span> one MCP
+            <span className="font-semibold text-ink-900">GaMa Link:</span> one MCP
             server that connects M5 to M10, so your AI assistant can work across all your GaMatech
             systems from one place.
           </p>
