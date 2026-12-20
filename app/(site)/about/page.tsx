@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { INDUSTRIES, PROOF_POINTS, SITE } from "@/lib/site";
+import { INDUSTRIES, SITE } from "@/lib/site";
 import { getProduct, type ProductSlug } from "@/lib/products";
 import { getService, type ServiceSlug } from "@/lib/services";
 import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
@@ -317,35 +317,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5. At a glance */}
-      <section aria-labelledby="glance-heading" className="pb-20 sm:pb-24">
-        <div className="container-page">
-          <Reveal>
-            <h2 id="glance-heading" className="text-sm font-bold uppercase tracking-[0.14em] text-ink-500 dark:text-ink-400">
-              At a glance
-            </h2>
-          </Reveal>
-          <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {PROOF_POINTS.map((point, index) => (
-              <Reveal key={point.label} delay={index * 70}>
-                <div className="card h-full !p-6">
-                  <dt className="text-3xl font-bold text-brand-900 dark:text-white">{point.value}</dt>
-                  <dd className="mt-2 text-sm text-ink-600 dark:text-ink-300">{point.label}</dd>
-                </div>
-              </Reveal>
-            ))}
-          </dl>
-          <Reveal delay={150}>
-            <p className="mt-6 max-w-3xl text-sm text-ink-600 dark:text-ink-300">
-              Based in {SITE.address.city}, {SITE.address.countryName}. Remote-first and working
-              with clients worldwide, with on-site discovery workshops and launch training where a
-              project warrants it.
-            </p>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* 6. How we work: the six commitments */}
+      {/* 5. How we work: the six commitments */}
       <section aria-labelledby="principles-heading" className="border-y border-ink-200 bg-ink-50/60 py-20 sm:py-24 dark:border-ink-800 dark:bg-ink-900/40">
         <div className="container-page">
           <Reveal className="mx-auto max-w-2xl text-center">
@@ -381,7 +353,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 7. Methodology */}
+      {/* 6. Methodology */}
       <section aria-labelledby="method-heading" className="bg-ink-50/60 pb-20 sm:pb-24 dark:bg-ink-900/40">
         <div className="container-page border-t border-ink-200 pt-20 sm:pt-24 dark:border-ink-800">
           <Reveal className="mx-auto max-w-2xl text-center">
@@ -399,7 +371,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 8. Industries */}
+      {/* 7. Industries */}
       <section aria-labelledby="industries-heading" className="border-t border-ink-200 py-20 sm:py-24 dark:border-ink-800">
         <div className="container-page">
           <Reveal className="max-w-3xl">
@@ -427,7 +399,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 9. Our work: case studies (placeholders on previews only) */}
+      {/* 8. Our work: case studies (placeholders on previews only) */}
       {showCaseStudies ? (
         <section aria-labelledby="work-heading" className="border-t border-ink-200 py-20 sm:py-24 dark:border-ink-800">
           <div className="container-page">
@@ -487,7 +459,7 @@ export default function AboutPage() {
         </section>
       ) : null}
 
-      {/* 10. Products and services, grouped by need */}
+      {/* 9. Products and services, grouped by need */}
       <section aria-labelledby="together-heading" className="border-t border-ink-200 bg-ink-50/60 py-20 sm:py-24 dark:border-ink-800 dark:bg-ink-900/40">
         <div className="container-page">
           <Reveal className="mx-auto max-w-2xl text-center">
@@ -541,7 +513,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 11. Call to action */}
+      {/* 10. Call to action */}
       <CtaBand
         heading="Let's find out whether we are a fit"
         sub="A 30-minute call, no deck, no obligation. Worst case you leave with a clearer view of your own problem."
