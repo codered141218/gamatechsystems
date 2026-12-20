@@ -100,13 +100,6 @@ export const COMPANY_FAQS = [
   },
 ] as const;
 
-export const PROOF_POINTS = [
-  { value: "6", label: "core systems, built and maintained in-house" },
-  { value: "2–4 wks", label: "to a live POS outlet" },
-  { value: "1 ledger", label: "from the till to the financial statements" },
-  { value: "<1s", label: "load time on the sites we build" },
-] as const;
-
 /** The two ways a client can end up after the Recommend stage. */
 export const SOLUTION_PATHS = [
   {
