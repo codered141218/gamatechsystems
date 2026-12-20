@@ -80,7 +80,8 @@ export default function ProductConstellation() {
         {/* The integration diagram */}
         <p className="sr-only">
           M5 to M10 each keep their own database and connect through one integration layer and
-          to each other, so any combination of them works as one system.
+          to each other, so any combination of them works as one system. Coming soon: GaMa Link,
+          one MCP server that connects M5 to M10 for your AI assistant.
         </p>
         <div className="relative mt-3 aspect-[4/5] sm:aspect-[6/5]">
           <svg
@@ -204,6 +205,43 @@ export default function ProductConstellation() {
             <span className="font-semibold text-ink-900">Start with one, add any other.</span> Each
             system you add connects to the ones you already run.
           </p>
+        </div>
+
+        {/* GaMa Link: the MCP server for all six systems. Not built yet, so it
+            is marked "Coming soon" and the copy only says what it will do. */}
+        <div
+          data-callout="gama-link"
+          className="mt-3 flex items-start gap-3 rounded-2xl border border-accent-200 bg-gradient-to-br from-accent-50 to-white p-3"
+        >
+          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-900 text-white">
+            <svg
+              aria-hidden="true"
+              className="h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <circle cx="12" cy="12" r="2.5" />
+              <circle cx="5" cy="5" r="1.8" />
+              <circle cx="19" cy="5" r="1.8" />
+              <circle cx="5" cy="19" r="1.8" />
+              <circle cx="19" cy="19" r="1.8" />
+              <path d="M6.4 6.4l3.8 3.8M17.6 6.4l-3.8 3.8M6.4 17.6l3.8-3.8M17.6 17.6l-3.8-3.8" />
+            </svg>
+          </span>
+          <div className="min-w-0 leading-snug">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span className="text-sm font-bold text-ink-900">GaMa Link</span>
+              <span className="badge bg-accent-100 text-[0.65rem] text-accent-800">Coming soon</span>
+            </p>
+            <p className="mt-1 text-xs text-ink-600 sm:text-[0.8rem]">
+              One MCP server that connects M5 to M10, so your AI assistant can work across all
+              your GaMatech systems from one place.
+            </p>
+          </div>
         </div>
       </div>
     </div>
