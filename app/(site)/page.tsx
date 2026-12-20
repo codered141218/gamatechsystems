@@ -61,9 +61,9 @@ export default async function HomePage() {
               {/* Exactly one H1 per page. */}
               <Reveal>
                 <h1 className="h1">
-                  Business systems built your way, and{" "}
+                  Business software that works the way your{" "}
                   <span className="relative inline-block">
-                    built to grow
+                    business does
                     <svg
                       className="absolute -bottom-2 left-0 h-3 w-full text-accent-500"
                       viewBox="0 0 220 12"
@@ -86,16 +86,19 @@ export default async function HomePage() {
 
               <Reveal delay={160}>
                 <p className="lede mt-7 max-w-xl">
-                  Restaurant and retail POS, ERP, payroll and HRIS, service desk and CRM,
-                  customized to how your business works. Start with one and add the rest as you
-                  grow — M5 to M10 integrate with each other.
+                  From point-of-sale and inventory to ERP, payroll and customer management,
+                  GaMatech provides practical business systems designed around your operations.
+                </p>
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-600 dark:text-ink-300">
+                  Start with a solution that fits your needs. Implement it with our team. Connect
+                  and expand your systems as your business grows.
                 </p>
               </Reveal>
 
               <Reveal delay={240}>
                 <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
-                  <Link href="/contact" className="btn-cta group">
-                    Get your free consultation
+                  <Link href="/products" className="btn-cta group">
+                    Explore our solutions
                     <svg
                       className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1"
                       viewBox="0 0 24 24"
@@ -109,8 +112,8 @@ export default async function HomePage() {
                       <path d="M4 12h15M13 6l6 6-6 6" />
                     </svg>
                   </Link>
-                  <Link href="/products" className="btn-secondary">
-                    See the products
+                  <Link href="/contact" className="btn-secondary">
+                    Talk to our team
                   </Link>
                 </div>
               </Reveal>
@@ -118,8 +121,8 @@ export default async function HomePage() {
               <Reveal delay={320}>
                 <ul className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm text-ink-600 dark:text-ink-300">
                   {[
-                    "Reply within 1 business day",
-                    "Fixed implementation pricing",
+                    "Practical implementation",
+                    "Transparent implementation pricing",
                     "Your data, exportable any time",
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-1.5">
