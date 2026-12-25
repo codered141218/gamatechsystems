@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PRODUCTS } from "@/lib/products";
 import CatalogIcon from "@/components/CatalogIcon";
 import { LogoMark } from "@/components/Logo";
+import GaMaLinkMark from "@/components/GaMaLinkMark";
 
 /**
  * Hero visual: the six core products as one integrated system.
@@ -60,19 +61,7 @@ export default function ProductConstellation() {
             </div>
           </div>
           <span className="badge shrink-0 gap-1 whitespace-nowrap bg-accent-50 text-accent-700">
-            <svg
-              aria-hidden="true"
-              className="h-3.5 w-3.5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.4"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" />
-              <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
-            </svg>
+            <GaMaLinkMark className="h-4 w-4" />
             GaMa Link
           </span>
         </div>
@@ -138,14 +127,14 @@ export default function ProductConstellation() {
             ))}
           </svg>
 
-          {/* Hub: GaMa Link, the MCP server that connects every system  */}
+          {/* Hub: GaMa Link, the MCP server that connects every system */}
           <div
             aria-hidden="true"
             data-node="hub"
             className="absolute flex aspect-square w-[22%] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-brand-200 bg-white shadow-[0_0_0_6px_rgb(241_244_251),0_18px_40px_-18px_rgb(10_26_62/0.45)]"
             style={{ left: `${HUB.x}%`, top: `${HUB.y}%` }}
           >
-            <LogoMark className="h-[36%] w-auto" />
+            <GaMaLinkMark className="h-[44%] w-[44%]" />
             <span className="mt-1 whitespace-nowrap text-[0.55rem] font-bold leading-none text-brand-800 sm:text-[0.65rem]">
               GaMa Link
             </span>
