@@ -88,7 +88,7 @@ export const PRODUCTS: readonly Product[] = [
       { q: "Does the POS work when the internet goes down?", a: "Yes. The terminal keeps taking orders and printing receipts offline, then syncs automatically once the connection returns. Losing internet during service should never stop you trading." },
       { q: "Can it track food cost per dish?", a: "Yes. Each menu item is linked to a recipe, so selling it deducts the component ingredients from stock. That gives you a live food cost percentage and gross profit per dish, rather than a figure reconstructed weeks later." },
       { q: "Does it handle more than one branch?", a: "Yes. Branches share one back office, with stock transfers between them, per-branch dashboards and a consolidated group view. A central commissary can run production for the others." },
-      { q: "Is it BIR compliant?", a: "The system produces the sales records, VAT breakdowns and discount logs your accountant needs. BIR accreditation of a specific POS configuration is handled as part of the rollout — talk to us about where you are in that process." },
+      { q: "Is it BIR ready?", a: "Yes, M5 is BIR ready. It produces the sales records, VAT breakdowns and discount logs your accountant needs. BIR accreditation of a specific POS configuration is handled as part of the rollout — talk to us about where you are in that process." },
     ],
     keywords: ["restaurant POS system", "kitchen display system", "restaurant inventory software", "restaurant POS Philippines"],
   },
