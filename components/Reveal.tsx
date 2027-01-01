@@ -29,7 +29,10 @@ import { useEffect, useRef, type ElementType, type ReactNode } from "react";
  *      screen is revealed within a second even if every scroll event were
  *      lost. Content further down still waits for the visitor to reach it,
  *      which is what makes it animate in rather than already being there.
- *   4. Print styles show everything, and any exception shows everything.
+ *   4. If this file has not run its first sweep shortly after the page starts
+ *      loading (bundle blocked, failed or slow), the inline script in the root
+ *      layout removes `js-anim`, which shows everything.
+ *   5. Print styles show everything, and any exception shows everything.
  */
 
 type RevealProps = {
@@ -86,6 +89,8 @@ function showAll(): void {
 
 function sweep(): void {
   frameQueued = false;
+  // Tells the deadline in app/layout.tsx that reveals are working.
+  document.documentElement.classList.add("reveal-ready");
   const fold = window.innerHeight - TRIGGER_INSET;
 
   for (const entry of Array.from(pending)) {

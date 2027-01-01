@@ -236,8 +236,10 @@
      The hidden state is scoped to `html.js-anim`, a class set by a tiny
      inline script in the document head. If that script never runs — no
      JavaScript, a blocked bundle, a CSP mistake — nothing is ever hidden
-     and the page renders as plain content. Hiding content by default and
-     relying on a script to reveal it is how a site ends up blank. */
+     and the page renders as plain content. The same script removes the class
+     again if the bundle that reveals content does not start in time. Hiding
+     content by default and relying on a script to reveal it is how a site
+     ends up blank. */
   .js-anim [data-reveal] {
     opacity: 0;
     transform: translate3d(0, 24px, 0);

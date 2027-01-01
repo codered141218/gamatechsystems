@@ -109,13 +109,23 @@ export const viewport: Viewport = {
  *
  * It also respects `prefers-reduced-motion` by not enabling animation at all
  * for visitors who have asked for less of it.
+ *
+ * This inline script always runs, but the code that reveals content ships in
+ * the JavaScript bundle, which can load late or not at all. So the script also
+ * sets a deadline: unless components/Reveal.tsx has added `reveal-ready` by
+ * then, `js-anim` is removed and the whole page shows without animation.
  */
+const REVEAL_DEADLINE_MS = 1500;
 const ENABLE_ANIMATION = `
 (function(){
   try{
     var m = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
     if (m && m.matches) return;
-    document.documentElement.classList.add('js-anim');
+    var c = document.documentElement.classList;
+    c.add('js-anim');
+    setTimeout(function(){
+      if (!c.contains('reveal-ready')) c.remove('js-anim');
+    }, ${REVEAL_DEADLINE_MS});
   }catch(e){}
 })();`;
 
